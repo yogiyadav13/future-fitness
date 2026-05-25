@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Best Practices -->
+  <title>Future Fitness | Forge Your Future | Premium Gym & Athletic Club</title>
+  <meta name="description" content="Experience the absolute pinnacle of fitness at Future Fitness. High-tech equipment, elite certified coaches, luxurious recovery spa, and custom personal programs. Step into tomorrow.">
+  <meta name="keywords" content="Future Fitness, Premium Gym, Personal Training, CrossFit, Cryotherapy, High-tech Fitness, Luxury Gym">
+  
+  <!-- Social Media & Web Previews -->
+  <meta property="og:title" content="Future Fitness | Premium Gym & Athletic Club">
+  <meta property="og:description" content="Step into the future of physical excellence. Futuristic equipment, customized pricing, elite certified trainers, and full-spectrum luxury recovery.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero_gym_dark.png">
+
+  <!-- Favicon placeholder (inline high-res athletic SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff5d00'/><circle cx='50' cy='50' r='25' fill='none' stroke='white' stroke-width='8'/><path d='M35 50 L65 50 M50 35 L50 65' stroke='white' stroke-width='8'/></svg>">
+
+  <!-- Modern Stylesheet Connection -->
+  <link rel="stylesheet" href="index.css">
+
+  <!-- FOUC (Flash of Unstyled Content) Theme Prevention Script -->
+  <meta name="color-scheme" content="dark light">
+  <script>
+    {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+        document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Sticky Shrinking Header -->
+  <header>
+    <div class="container">
+      <a href="#" class="logo" id="header-logo" aria-label="Future Fitness Home">
+        FUTURE<span>FITNESS</span><span class="logo-dot"></span>
+      </a>
+      
+      <!-- Desktop Navigation Menu -->
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="#features">Amenities</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#pricing">Membership</a></li>
+          <li><a href="#trainers">Trainers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <div class="header-actions">
+        <!-- Light / Dark Switcher Toggle -->
+        <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle light or dark theme">
+          <!-- Moon Icon -->
+          <svg class="moon-icon" viewBox="0 0 24 24">
+            <path d="M12 3a9 9 0 1 0 9 9 9.97 9.97 0 0 0-9-9zm0 16a7 7 0 1 1 7-7 7.02 7.02 0 0 1-7 7z"/>
+            <path d="M12 21a9.004 9.004 0 0 0 9-9h-2a7 7 0 0 1-14 0H3a9.004 9.004 0 0 0 9 9z"/>
+          </svg>
+          <!-- Sun Icon -->
+          <svg class="sun-icon" viewBox="0 0 24 24">
+            <path d="M12 7a5 5 0 1 0 5 5 5.006 5.006 0 0 0-5-5zm0 8a3 3 0 1 1 3-3 3.003 3.003 0 0 1-3 3zm0-10a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1zm0 14a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1zm8.071-12.071a1 1 0 0 0-1.414 0l-.707.707a1 1 0 1 0 1.414 1.414l.707-.707a1 1 0 0 0 0-1.414zm-14.142 14.142a1 1 0 0 0-1.414 0l-.707.707a1 1 0 1 0 1.414 1.414l.707-.707a1 1 0 0 0 0-1.414zM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2zM4 11H3a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2zm14.071 3.071a1 1 0 0 0 0 1.414l.707.707a1 1 0 0 0 1.414-1.414l-.707-.707a1 1 0 0 0-1.414 0zm-14.142-14.142a1 1 0 0 0 0 1.414l.707.707a1 1 0 0 0 1.414-1.414l-.707-.707a1 1 0 0 0-1.414 0z"/>
+          </svg>
+        </button>
+        
+        <button class="glow-btn-cyan open-booking-btn" data-plan="custom pricing" aria-haspopup="dialog">BOOK TOUR</button>
+        
+        <!-- Mobile Nav Trigger -->
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Open mobile menu" aria-controls="mobile-nav-drawer">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu Overlay -->
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-header">
+      <a href="#" class="logo">FUTURE<span>FITNESS</span></a>
+      <button class="mobile-close-btn" id="mobile-close-btn" aria-label="Close mobile menu">×</button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a href="#features">Amenities</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#pricing">Membership</a></li>
+      <li><a href="#trainers">Trainers</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="glow-btn-orange open-booking-btn" data-plan="Custom Booking" style="margin-top: 20px;">START NOW</button>
+  </aside>
+
+  <!-- Main Hero Section -->
+  <section class="hero" id="home">
+    <img src="assets/images/hero_gym_dark.png" alt="Futuristic premium gym interior backdrop with neon orange and cyan glowing panels" class="hero-bg-image">
+    
+    <div class="container">
+      <div class="hero-content">
+        <span class="badge-orange">Re-engineered Physicality</span>
+        <h1>Forge Your <br><span class="text-gradient-orange">Ultimate Future</span></h1>
+        <p>Future Fitness merges hyper-premium athletic infrastructure, customized biometric programming, and luxury recovery sciences to re-engineer what your body is truly capable of.</p>
+        
+        <div class="hero-ctas">
+          <button class="glow-btn-orange open-booking-btn" data-plan="VIP Experience">CLAIM COMPLIMENTARY VOUCHER</button>
+          <button class="glow-btn-cyan" onclick="document.getElementById('pricing').scrollIntoView();">VIEW PLANS</button>
+        </div>
+        
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>5,000<span>+</span></h3>
+            <p>Active Citizens</p>
+          </div>
+          <div class="stat-item">
+            <h3>45<span>+</span></h3>
+            <p>Elite Bio-Coaches</p>
+          </div>
+          <div class="stat-item">
+            <h3>99.4<span>%</span></h3>
+            <p>Goal Reached Ratio</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Floating Glass Card Visual Representation -->
+      <div class="hero-visual-container">
+        <div class="hero-glow-card glass-panel">
+          <div class="glow-card-header">
+            <span class="glow-card-logo">FUTURE<span>FIT</span></span>
+            <span class="card-pill">ACTIVE SCAN</span>
+          </div>
+          <h3 class="glow-card-title">Biometric Metric Profile</h3>
+          <div class="glow-card-detail">
+            <div class="detail-row">
+              <span>Cardio Efficiency</span>
+              <span>VO2 Max 54.2</span>
+            </div>
+            <div class="detail-row">
+              <span>Muscle Index Score</span>
+              <span>88/100 (Optimal)</span>
+            </div>
+            <div class="detail-row">
+              <span>Recovery Window</span>
+              <span>18 Hours</span>
+            </div>
+            <div class="glow-card-meter">
+              <div class="glow-card-meter-fill"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bento Grid Amenities Section -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="badge-cyan">Full Spectrum Integration</span>
+        <h2>Premium Core Amenities</h2>
+        <p>Step inside a space where high technology integrates smoothly with raw power to create a frictionless athletic ecosystem.</p>
+      </div>
+      
+      <div class="features-grid">
+        <!-- Bento Card 1 (Large) -->
+        <div class="bento-card bento-card-large glass-panel scroll-reveal" id="amenity-access">
+          <div class="bento-icon">🔒</div>
+          <div class="bento-content">
+            <h3>24/7 Premium Biometric Keyless Access</h3>
+            <p>Enter the facility at any hour of the day or night using our premium face-recognition or smart biometric scanner keys. Complete safety, complete privacy, absolute convenience.</p>
+          </div>
+        </div>
+        
+        <!-- Bento Card 2 -->
+        <div class="bento-card glass-panel scroll-reveal" id="amenity-analysis">
+          <div class="bento-icon">⚡</div>
+          <div class="bento-content">
+            <h3>Bio-Electric Strength Analysis</h3>
+            <p>Smart carbon-fiber equipment connected to sensors tracks raw outputs, concentric/eccentric speed, and delivers automated weight load recommendations.</p>
+          </div>
+        </div>
+        
+        <!-- Bento Card 3 -->
+        <div class="bento-card glass-panel scroll-reveal" id="amenity-coaches">
+          <div class="bento-icon">🏆</div>
+          <div class="bento-content">
+            <h3>Certified Olympic Bio-Coaches</h3>
+            <p>Work directly with national-level coaches, kinesiology graduates, and Olympic trainers who design programs matching your exact physiological markers.</p>
+          </div>
+        </div>
+        
+        <!-- Bento Card 4 (Large) -->
+        <div class="bento-card bento-card-large glass-panel scroll-reveal" id="amenity-recovery">
+          <div class="bento-icon">❄️</div>
+          <div class="bento-content">
+            <h3>Sub-Zero Cryotherapy & Luxury Spa</h3>
+            <p>Drastically accelerate cell recovery inside our state-of-the-art cryo-chambers, custom saunas, hyperbaric oxygen pods, and neon-lit mineral cold plunges.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Day-Filtered Schedule Section -->
+  <section class="section section-bg-dark" id="schedule">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="badge-orange">Real-Time Fluid Schedule</span>
+        <h2>High-Intensity Classes</h2>
+        <p>Filter programs dynamically by day. Challenge yourself with athletic workouts led by our elite performance team.</p>
+      </div>
+      
+      <!-- Day Selector Filter Tabs -->
+      <div class="schedule-tabs scroll-reveal" role="tablist">
+        <button class="tab-btn is-active" data-day="mon" role="tab" aria-selected="true">Mon</button>
+        <button class="tab-btn" data-day="tue" role="tab" aria-selected="false">Tue</button>
+        <button class="tab-btn" data-day="wed" role="tab" aria-selected="false">Wed</button>
+        <button class="tab-btn" data-day="thu" role="tab" aria-selected="false">Thu</button>
+        <button class="tab-btn" data-day="fri" role="tab" aria-selected="false">Fri</button>
+        <button class="tab-btn" data-day="sat" role="tab" aria-selected="false">Sat</button>
+        <button class="tab-btn" data-day="sun" role="tab" aria-selected="false">Sun</button>
+      </div>
+      
+      <!-- Dynamic Class Display Grid -->
+      <div class="schedule-grid" id="schedule-grid">
+        <!-- Class Card 1 -->
+        <article class="class-card scroll-reveal" data-days="mon,wed,fri" id="class-hyper-strength">
+          <img src="assets/images/class_strength.png" alt="Heavy barbell squats lifting session action visual" class="class-card-bg">
+          <div class="class-card-gradient"></div>
+          <div class="class-card-content">
+            <span class="class-time">07:00 AM - 08:30 AM</span>
+            <h3>Hypertrophy Strength Labs</h3>
+            <div class="class-instructor">
+              <span>Coach Alex Mercer</span>
+              <span class="class-spots">4 Spots Left</span>
+            </div>
+          </div>
+        </article>
+        
+        <!-- Class Card 2 -->
+        <article class="class-card scroll-reveal" data-days="mon,tue,thu,fri" id="class-neon-cardio">
+          <img src="assets/images/class_cardio.png" alt="Futuristic speed sprints on modern neon treadmills visual" class="class-card-bg">
+          <div class="class-card-gradient"></div>
+          <div class="class-card-content">
+            <span class="class-time">09:00 AM - 10:00 AM</span>
+            <h3>Neon Cardio Speedways</h3>
+            <div class="class-instructor">
+              <span>Coach Sarah Jenkins</span>
+              <span class="class-spots">8 Spots Left</span>
+            </div>
+          </div>
+        </article>
+        
+        <!-- Class Card 3 -->
+        <article class="class-card scroll-reveal" data-days="tue,thu,sat" id="class-power-crossfit">
+          <img src="assets/images/class_strength.png" alt="High energy heavy Olympic lifting session" class="class-card-bg">
+          <div class="class-card-gradient"></div>
+          <div class="class-card-content">
+            <span class="class-time">05:30 PM - 07:00 PM</span>
+            <h3>Power Olympic CrossFit</h3>
+            <div class="class-instructor">
+              <span>Coach Alex Mercer</span>
+              <span class="class-spots">Full Booked</span>
+            </div>
+          </div>
+        </article>
+        
+        <!-- Class Card 4 -->
+        <article class="class-card scroll-reveal" data-days="wed,fri,sun" id="class-bio-cardio">
+          <img src="assets/images/class_cardio.png" alt="High speed endurance treadmill running" class="class-card-bg">
+          <div class="class-card-gradient"></div>
+          <div class="class-card-content">
+            <span class="class-time">06:00 PM - 07:00 PM</span>
+            <h3>Bio-Metrical Cardio Peak</h3>
+            <div class="class-instructor">
+              <span>Coach Sarah Jenkins</span>
+              <span class="class-spots">5 Spots Left</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Class Card 5 (Sleek CSS Fallback layout due to Flexibility visual quota) -->
+        <article class="class-card scroll-reveal" data-days="tue,wed,sat,sun" id="class-fluid-mobility" style="background: linear-gradient(135deg, rgba(255, 93, 0, 0.2) 0%, rgba(0, 229, 255, 0.2) 100%);">
+          <div class="class-card-gradient"></div>
+          <div class="class-card-content">
+            <span class="class-time">08:00 AM - 09:30 AM</span>
+            <h3>Fluid Mobility & Hatha Flow</h3>
+            <div class="class-instructor">
+              <span>Coach Marcus Sterling</span>
+              <span class="class-spots">12 Spots Left</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Membership Calculator & Comparison Section -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="badge-cyan">Custom Value Framework</span>
+        <h2>Flexible Pricing Tiers</h2>
+        <p>Select a baseline tier and slide your options dynamically to construct your customized membership value package.</p>
+      </div>
+      
+      <div class="pricing-layout">
+        <!-- Custom Membership Interactive Calculator -->
+        <div class="calculator-card glass-panel scroll-reveal">
+          <h3>Construct Your Vibe</h3>
+          
+          <!-- Select Baseline Plan -->
+          <div class="calc-input-group">
+            <label for="calc-plan-select" style="font-weight: 600; font-size: 0.85rem; color: var(--text-secondary);">1. Choose Baseline Tier</label>
+            <select id="calc-plan-select" class="calc-select" aria-label="Select baseline membership tier">
+              <option value="basic">Basic Membership ($29/mo)</option>
+              <option value="elite" selected>Elite Membership ($79/mo) - Recommended</option>
+              <option value="vip">VIP Membership ($149/mo)</option>
+            </select>
+          </div>
+          
+          <!-- Slider 1: Duration -->
+          <div class="calc-input-group">
+            <div class="calc-label-row">
+              <span id="label-duration">2. Commit Duration</span>
+              <span id="duration-val">3 Months</span>
+            </div>
+            <input type="range" id="calc-duration" min="1" max="12" step="1" value="3" list="duration-steps" aria-labelledby="label-duration">
+            <datalist id="duration-steps">
+              <option value="1">1</option>
+              <option value="3">3</option>
+              <option value="6">6</option>
+              <option value="12">12</option>
+            </datalist>
+            <span style="font-size: 0.75rem; color: var(--text-muted);">Commit 3 mo: 10% off | 6 mo: 15% off | 12 mo: 25% off</span>
+          </div>
+          
+          <!-- Slider 2: Personal Training Sessions -->
+          <div class="calc-input-group">
+            <div class="calc-label-row">
+              <span id="label-pt">3. Weekly Personal Coaching Sessions</span>
+              <span id="pt-val">0</span>
+            </div>
+            <input type="range" id="calc-pt" min="0" max="8" step="1" value="0" aria-labelledby="label-pt">
+            <span style="font-size: 0.75rem; color: var(--text-muted);">Premium direct coaching sessions, added at $40 each per month</span>
+          </div>
+          
+          <!-- Addons checkboxes -->
+          <div class="calc-input-group">
+            <label style="font-weight: 600; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 8px;">4. Premium Add-ons</label>
+            
+            <label class="calc-checkbox-group">
+              <input type="checkbox" id="addon-247">
+              <span>Full-Access 24/7 Locker Smart Pass (+$10/mo)</span>
+            </label>
+            
+            <label class="calc-checkbox-group">
+              <input type="checkbox" id="addon-spa">
+              <span>Luxury Spa & Cryotherapy Unlimited Pass (+$15/mo)</span>
+            </label>
+          </div>
+          
+          <!-- Calculated Result Display -->
+          <div class="calc-result-box">
+            <div class="calc-price" id="calc-final-price">$79</div>
+            <div style="font-size: 0.85rem; color: var(--text-secondary); font-weight: 500;">ESTIMATED CUSTOM MONTHLY TOTAL</div>
+            <button class="glow-btn-orange open-booking-btn" data-plan="Custom Calculator Plan" style="width: 100%; margin-top: 20px;">ACQUIRE PACKAGE</button>
+          </div>
+        </div>
+        
+        <!-- Standard Tier Pricing Cards -->
+        <div class="pricing-cards">
+          <!-- Card 1: Basic -->
+          <div class="pricing-card glass-panel scroll-reveal" id="tier-basic">
+            <div class="pricing-card-info">
+              <h4>Basic Pass</h4>
+              <p>Essential strength foundations and class entries.</p>
+            </div>
+            <ul class="pricing-card-features">
+              <li>Full locker room access</li>
+              <li>Standard equipment</li>
+              <li>2 guest passes / month</li>
+            </ul>
+            <div class="pricing-card-action">
+              <div class="pricing-card-price">$29<span>/mo</span></div>
+              <button class="glow-btn-cyan open-booking-btn" data-plan="Basic Plan" aria-haspopup="dialog">CHOOSE BASIC</button>
+            </div>
+          </div>
+          
+          <!-- Card 2: Elite (Featured) -->
+          <div class="pricing-card glass-panel pricing-card-highlight scroll-reveal" id="tier-elite">
+            <div class="pricing-card-badge">RECOMMENDED</div>
+            <div class="pricing-card-info">
+              <h4>Elite Energy</h4>
+              <p>High performance tracking, complete facility access.</p>
+            </div>
+            <ul class="pricing-card-features">
+              <li>All Basic amenities</li>
+              <li>Unlimited Cryo-spa</li>
+              <li>Biometric scanning profile</li>
+              <li>4 active class reservations</li>
+            </ul>
+            <div class="pricing-card-action">
+              <div class="pricing-card-price">$79<span>/mo</span></div>
+              <button class="glow-btn-orange open-booking-btn" data-plan="Elite Plan" aria-haspopup="dialog">CHOOSE ELITE</button>
+            </div>
+          </div>
+          
+          <!-- Card 3: VIP -->
+          <div class="pricing-card glass-panel scroll-reveal" id="tier-vip">
+            <div class="pricing-card-info">
+              <h4>VIP Obsidian</h4>
+              <p>Unlimited high-tech performance coaching and recovery.</p>
+            </div>
+            <ul class="pricing-card-features">
+              <li>Full 24/7 smart access</li>
+              <li>Dedicated biometrical coach</li>
+              <li>Cryo-chamber & VIP lounge</li>
+              <li>Complimentary nutrition bar</li>
+            </ul>
+            <div class="pricing-card-action">
+              <div class="pricing-card-price">$149<span>/mo</span></div>
+              <button class="glow-btn-cyan open-booking-btn" data-plan="VIP Obsidian Plan" aria-haspopup="dialog">CHOOSE VIP</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trainers Section -->
+  <section class="section section-bg-dark" id="trainers">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="badge-orange">Physiological Masters</span>
+        <h2>Meet Our Coaches</h2>
+        <p>Our trainers hold elite degrees, world championships, and national strength titles. They are dedicated entirely to your progress.</p>
+      </div>
+      
+      <div class="trainers-grid">
+        <!-- Trainer 1 -->
+        <article class="trainer-card scroll-reveal" id="trainer-sarah-card">
+          <img src="assets/images/trainer_sarah.png" alt="Sarah Jenkins, Elite Athletic Cardio Trainer Portrait" class="trainer-image">
+          <div class="trainer-overlay">
+            <h3>Sarah Jenkins</h3>
+            <span class="trainer-specialty">Cardio Efficiency & HIIT Specialist</span>
+            <p class="trainer-bio">Sarah is a certified Kinesiology graduate with over 8 years coaching national track athletes and high-energy conditioning teams.</p>
+          </div>
+        </article>
+        
+        <!-- Trainer 2 -->
+        <article class="trainer-card scroll-reveal" id="trainer-alex-card">
+          <img src="assets/images/trainer_alex.png" alt="Alex Mercer, Olympic Powerlifting and Strength Coach Portrait" class="trainer-image">
+          <div class="trainer-overlay">
+            <h3>Alex Mercer</h3>
+            <span class="trainer-specialty">Olympic Powerlifting & Heavy Strength</span>
+            <p class="trainer-bio">Alex is a competitive powerlifting champion holding three national records. He is highly passionate about raw power mechanics.</p>
+          </div>
+        </article>
+        
+        <!-- Trainer 3 -->
+        <article class="trainer-card scroll-reveal" id="trainer-marcus-card">
+          <img src="assets/images/trainer_marcus.png" alt="Marcus Sterling, Calisthenics and Athletic Dynamics Coach Portrait" class="trainer-image">
+          <div class="trainer-overlay">
+            <h3>Marcus Sterling</h3>
+            <span class="trainer-specialty">Calisthenics & Joint Mobility Master</span>
+            <p class="trainer-bio">Marcus focuses on bodyweight mastery, core functional stabilization, and restoring optimal structural movement ranges.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Booking Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="badge-cyan">Synchronize Coordinates</span>
+        <h2>Establish Contact</h2>
+        <p>Send our team an initial query or reserve a spot for a physical tour of the futuristic facilities.</p>
+      </div>
+      
+      <div class="contact-layout">
+        <!-- Contact Details and Map placeholder -->
+        <div class="contact-info scroll-reveal">
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div class="info-content">
+              <h4>Gym HQ Coordinate</h4>
+              <p>100 Cybernetic Boulevard, Silicon Valley, CA 94025</p>
+            </div>
+          </div>
+          
+          <div class="info-item">
+            <div class="info-icon">✉️</div>
+            <div class="info-content">
+              <h4>Direct Digital Query</h4>
+              <p>future@futurefitness.com</p>
+            </div>
+          </div>
+          
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div class="info-content">
+              <h4>Secure Comm-Line</h4>
+              <p>+1 (555) 734-4648</p>
+            </div>
+          </div>
+          
+          <!-- Sleek Map Vector Representation -->
+          <div class="glass-panel" style="height: 250px; border-radius: var(--radius-md); overflow: hidden; position: relative;">
+            <div style="background: radial-gradient(circle at center, #1b2030 0%, #0d0e12 100%); height: 100%; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px;">
+              <div>
+                <div style="font-size: 2rem; color: var(--accent-orange); margin-bottom: 8px;">🛰️</div>
+                <h4 style="font-family: var(--font-heading); margin-bottom: 4px;">SATELLITE POSITION MAP</h4>
+                <p style="font-size: 0.8rem; color: var(--text-muted); max-width: 250px;">Silicon Valley Hub, Sector 4. Free valet smart parking for members.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Interactive Form -->
+        <form class="contact-form glass-panel scroll-reveal" id="direct-contact-form" aria-label="Gym contact and tour booking form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-name">First & Last Name</label>
+              <input type="text" id="contact-name" placeholder="John Doe" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="contact-email">Digital Email Address</label>
+              <input type="email" id="contact-email" placeholder="john@example.com" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="contact-interest">Primary Athletic Target</label>
+            <select id="contact-interest" aria-label="Primary Athletic Target">
+              <option value="strength">Hypertrophy Strength Labs</option>
+              <option value="cardio">Cardio Peak Endurance</option>
+              <option value="crossfit">Olympic High-Intensity CrossFit</option>
+              <option value="recovery">Luxury Sub-Zero Recovery Spa</option>
+              <option value="tour">General Cyber Facility Tour</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="contact-message">Encrypted Message</label>
+            <textarea id="contact-message" rows="5" placeholder="Specify any unique dietary targets, biometric concerns, or scheduling questions..." required></textarea>
+          </div>
+          
+          <button type="submit" class="glow-btn-orange" style="align-self: flex-start;">TRANSMIT SIGNAL</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">FUTURE<span>FITNESS</span><span class="logo-dot"></span></a>
+          <p>We forge athletic futures using the absolute peak of modern biometrical technology, luxurious muscle recovery systems, and Olympic training methods.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Future Fitness Instagram">📸</a>
+            <a href="#" class="social-icon" aria-label="Future Fitness YouTube">📺</a>
+            <a href="#" class="social-icon" aria-label="Future Fitness Twitter">🐦</a>
+          </div>
+        </div>
+        
+        <div class="footer-column">
+          <h4>Vibe Sections</h4>
+          <ul class="footer-links">
+            <li><a href="#features">Amenities Integration</a></li>
+            <li><a href="#schedule">Class Calendar</a></li>
+            <li><a href="#pricing">Custom Packages</a></li>
+            <li><a href="#trainers">Elite Bio-Coaches</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-column">
+          <h4>Legal Protocols</h4>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Protocol</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Biometric Consent Policy</a></li>
+            <li><a href="#">Liability Waiver</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-column footer-newsletter">
+          <h4>Vitals Newsletter</h4>
+          <p>Receive bi-weekly research reports on cryotherapy, muscle gains, and athletic biological parameters.</p>
+          <form class="newsletter-form" id="newsletter-form" aria-label="Newsletter Subscription Form">
+            <input type="email" placeholder="enter email address" aria-label="Newsletter email address" required>
+            <button type="submit" class="glow-btn-orange" style="padding: 12px 20px;">JOIN</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Future Fitness. Re-engineering athletic capability across all parameters. Designed with premium high-contrast layouts.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Digital Security</a>
+          <a href="#">Sitemap Protocol</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 8. Native HTML5 Dialog (Glassmorphism Modal Popover) -->
+  <dialog id="booking-dialog" aria-modal="true">
+    <button class="dialog-close" aria-label="Close dialog modal">×</button>
+    <div class="dialog-header">
+      <h3>RESERVE ACCESS</h3>
+      <p>Fill out the parameters below to confirm your customized program registration slot.</p>
+    </div>
+    
+    <form id="dialog-booking-form" class="contact-form" style="padding: 0; background: transparent; border: none; box-shadow: none;">
+      <input type="hidden" id="selected-plan-input" value="Custom Pricing">
+      
+      <div class="form-group">
+        <label for="booking-name">Full Identification Name</label>
+        <input type="text" id="booking-name" placeholder="John Doe" required>
+      </div>
+      
+      <div class="form-group" style="margin-top: 16px;">
+        <label for="booking-email">Digital Email Address</label>
+        <input type="email" id="booking-email" placeholder="john@example.com" required>
+      </div>
+
+      <div class="form-group" style="margin-top: 16px;">
+        <label for="booking-phone">Secure Phone Coordinates</label>
+        <input type="tel" id="booking-phone" placeholder="+1 (555) 000-0000" required>
+      </div>
+      
+      <button type="submit" class="glow-btn-orange" style="width: 100%; margin-top: 28px; justify-content: center;">CONFIRM BOOKING</button>
+    </form>
+  </dialog>
+
+  <!-- Interactive JavaScript Connections -->
+  <script src="app.js"></script>
+</body>
+</html>

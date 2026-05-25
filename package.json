@@ -1,0 +1,16 @@
+{
+  "name": "future-fitness",
+  "version": "1.0.0",
+  "description": "Premium, high-performance static website for Future Fitness Gym.",
+  "scripts": {
+    "dev": "npx http-server -p 3000 -o"
+  },
+  "keywords": [
+    "gym",
+    "fitness",
+    "premium",
+    "website"
+  ],
+  "author": "Antigravity",
+  "license": "ISC"
+}
